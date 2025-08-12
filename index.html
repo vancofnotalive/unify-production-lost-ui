@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/LostPage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+.page {
+    position: relative;
+    /* background: url('https://i.pinimg.com/originals/03/0b/aa/030baa83576b513987576aca335bcb35.gif'); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    
+}
+.background-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+
+    overflow: hidden;
+
+}
+.background-page img {
+    position: absolute;
+}
+.main-card {
+  position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+.heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(255, 255, 255 , 0.880);
+    user-select: none;
+
+}
+
+.heading h2 {
+    color: rgb(255, 255, 255 , 0.8);
+}
+.heading h3 {
+    color: rgb(255, 255, 255 , 0.8);
+}
+.sub-heading {
+    background: rgba(255, 255, 255, 0.15);
+    /* background: rgb(255, 0, 0); */
+    border-radius: 2dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    box-shadow:
+      inset 0 0 10px rgba(255,255,255,0.1),
+      0 4px 12px rgba(0,0,0,0.2);
+      align-self: center;
+}
+
+.sub-heading h1 {
+    /* color: rgb(0, 0, 0 , 0.6); */
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+}
+.sub-heading main {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: start;
+    justify-content: center;
+    overflow-y: scroll;
+    align-self: center;
+    align-content: start;
+}
+.sub-heading main a {
+    /* background-color: rgb(1, 144, 187); */
+    background-color: #007ACC;
+    border-radius: 1dvh;
+    display: flex;
+    align-items: center;
+    color: white;
+    transition: transform 200ms , filter 200ms;
+    font-weight: 600;
+}
+.sub-heading main a i {
+    margin-right: 1ch !important;
+}
+.sub-heading a:hover {
+    transform: translate(0 , -3%) scale(1.020);
+    filter: brightness(120%);
+}
+.home {
+    background-color: #007ACC;
+}
+.logo {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: rgb(255, 255, 255 , 0);
+    z-index: +1;
+    border-radius: 1dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo img {
+    filter: brightness(0) invert(1);
+    opacity: 0.9;
+}
+
+
+
+
+
+
+
+
+
+
+     * {
+      margin: 0 !important;
+      padding: 0 !important;
+      flex-shrink: 0 !important;
+      scrollbar-width: none;
+    }
+:root {
+  --link-color: rgb(54, 54, 54);;
+}
+    a {
+      text-decoration: none;
+    }
+    h1, h2 , h3 , h4 , h5 ,h6 , strong , span , p , a {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+input {
+  border: none;
+  outline: none;
+}
+    if-block {
+      display: none;
+    }
+
+   /* Phones (Portrait) */
+@media (max-width: 480px) {
+  if-block[device*="phone"] {
+    display: contents;
+  }
+  .form-header {
+    justify-content: center;
+  }
+  .form-img {
+    position: relative !important;
+  }
+  .form-img img {
+    width: 50% !important;
+  }
+}
+
+/* Phones (Landscape) and Small Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  if-block[device*="tab"] {
+    display: contents;
+  }
+}
+
+/* Tablets (Landscape) and Small Laptops */
+@media (min-width: 769px) and (max-width: 1024px) {
+  if-block[device*="lap"] {
+    display: contents;
+  }
+}
+
+/* Desktops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  if-block[device*="pc"] {
+    display: contents;
+  }
+}
+
+/* Large Desktops / TVs */
+@media (min-width: 1441px) {
+  if-block[device*="tv"] {
+    display: contents;
+  }
+}
+
+    body {
+      display: flex;
+      overflow: hidden;
+      width: 100dvw;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      if-block[theme=dark] {
+        display: contents;
+      }
+      if-block[theme=light] {
+        display: none;
+      }
+}
+
+@media (prefers-color-scheme: light) {
+if-block[theme=dark] {
+        display: none;
+      }
+      if-block[theme=light] {
+        display: contents;
+      }
+}
+target-block {
+  display: none;
+}
+target-block[data-active="true"] {
+  display: contents;
+}
+
+
+img {
+    width: 100%;
+    user-select: none !important;
+     -webkit-user-drag: none;
+}
+
+
+
+
+
+</style>
+</head>
+<body class="page" id="page">
+    <if-block device="pc || tab || lap || tv">
+
+    <section class="logo {
+        height: .page_H / 10;
+        width: .page_W / 8;
+    }">
+    <img class=" {
+        width: $t$.logo_W / 1.2;    
+    }" src="https://i.postimg.cc/3wRXXvyy/blue-upscalemedia-transformed.png" alt="" srcset="">
+    </section>
+
+    
+    </if-block>
+<if-block device="phone">
+    <section class="logo {
+        height: .page_H / 10;
+        width: .page_W / 3;
+    }" style="opacity: 0.8;">
+    <img class=" {
+        width: $t$.logo_W / 1.5;    
+    }" src="https://i.postimg.cc/3wRXXvyy/blue-upscalemedia-transformed.png" alt="" srcset="">
+    </section>
+    </if-block>
+
+
+<section class="background-page {
+    height: .page_H;
+    width: .page_W;
+}">
+<if-block device="pc || tab || lap tv">
+
+<img class=" {
+    width: .page_W * 1.150;
+    min-height: .page_H * 1.150;
+}" src="https://i.pinimg.com/originals/03/0b/aa/030baa83576b513987576aca335bcb35.gif" alt="" srcset="">
+
+</if-block>
+<if-block device="phone">
+
+<img class=" {
+    width: .page_W * 1.3;
+    min-height: .page_H * 1.150;
+}" src="https://i.pinimg.com/originals/03/0b/aa/030baa83576b513987576aca335bcb35.gif" alt="" srcset="">
+
+</if-block>
+</section>
+<if-block device="pc || tab || lap || tv">
+
+
+<section class="main-card {
+    height: .page_H / 2;
+    width: .page_W / 2;
+}">
+<section class="heading {
+    height: $t$.main-card_H;
+    width: $t$.main-card_W;
+}">
+    <h1 class=" {
+        fs: ($t$.heading_H + $t$.heading_W) / 15;
+    }">Oops!</h1>
+    <h2 class=" {
+        fs: ($t$.heading_H + $t$.heading_W) / 40;
+    }">Looks like you are lost in the ocean</h2>
+    <h3 class=" {
+        fs: ($t$.heading_H + $t$.heading_W) / 60;
+    }">You’ve landed on a broken link</h3>
+
+
+    <!-- min-height: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 2; -->
+    <section class="sub-heading {
+        height: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 1.5;
+        width: $t$.heading_W / 1.1;
+        marginT: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 8 !i;
+    }">
+        <h1>
+            Looking for one of these instead?
+        </h1>
+        <main class=" pages {
+            height: (($t$.sub-heading_H - $t$.sub-heading@h1_H) / 1.4) - (($t$.sub-heading_H - $t$.sub-heading@h1_H) / 10);
+            width: $t$.sub-heading_W / 1.1;
+            marginT: (($t$.sub-heading_H - $t$.sub-heading@h1_H) / 10) !i;
+        }">
+
+            <a href="/Home/Index" class=" home pages-link {
+                height: $t$.pages_H / 2;
+                paddingB: ($t$.pages_H + $t$.pages_W) / 150 !i;
+                paddingT: ($t$.pages_H + $t$.pages_W) / 150 !i;
+                paddingL: ($t$.pages_H + $t$.pages_W) / 50 !i;
+                paddingR: ($t$.pages_H + $t$.pages_W) / 50 !i;
+                max-width: $t$.pages_W / 3.5;
+                fs: ($t$.pages_H + $t$.pages_W) / 50;
+            }">
+                <i class="fa-solid fa-home"></i>
+                <span>Home</span>
+            </a>
+        <a href="/account/signup" class=" register pages-link {
+            height: $t$.pages_H / 2;
+            paddingB: ($t$.pages_H + $t$.pages_W) / 150 !i;
+            paddingT: ($t$.pages_H + $t$.pages_W) / 150 !i;
+            paddingL: ($t$.pages_H + $t$.pages_W) / 50 !i;
+            paddingR: ($t$.pages_H + $t$.pages_W) / 50 !i;
+            max-width: $t$.pages_W / 3.5;
+            fs: ($t$.pages_H + $t$.pages_W) / 50;
+            margin-left: $t$.pages_W / 50 !i;
+            margin-bottom: $t$.pages_W / 50 !i;
+        }">
+            <i class="fa-solid fa-door-open"></i>
+            <span>Register</span>
+        </a>
+        <a href="/Account/Login" class=" login pages-link {
+            height: $t$.pages_H / 2;
+            paddingB: ($t$.pages_H + $t$.pages_W) / 150 !i;
+            paddingT: ($t$.pages_H + $t$.pages_W) / 150 !i;
+            paddingL: ($t$.pages_H + $t$.pages_W) / 50 !i;
+            paddingR: ($t$.pages_H + $t$.pages_W) / 50 !i;
+            max-width: $t$.pages_W / 3.5;
+            fs: ($t$.pages_H + $t$.pages_W) / 50;
+            margin-left: $t$.pages_W / 50 !i;
+            margin-bottom: $t$.pages_W / 50 !i;
+        }">
+            <i class="fa-solid fa-user"></i>
+            <span>Login</span>
+        </a>
+        <a href="/Account/ResetPassword" class=" reset-password pages-link {
+            height: $t$.pages_H / 2;
+            paddingB: ($t$.pages_H + $t$.pages_W) / 150 !i;
+            paddingT: ($t$.pages_H + $t$.pages_W) / 150 !i;
+            paddingL: ($t$.pages_H + $t$.pages_W) / 50 !i;
+            paddingR: ($t$.pages_H + $t$.pages_W) / 50 !i;
+            max-width: $t$.pages_W / 3.5;
+            fs: ($t$.pages_H + $t$.pages_W) / 50;
+            margin-left: $t$.pages_W / 50 !i;
+            margin-bottom: $t$.pages_W / 50 !i;
+        }">
+            <i class="fa-solid fa-key"></i>
+            <span>Reset password</span>
+        </a>
+        <a href="/User/index" class=" chat pages-link {
+            height: $t$.pages_H / 2;
+            paddingB: ($t$.pages_H + $t$.pages_W) / 150 !i;
+            paddingT: ($t$.pages_H + $t$.pages_W) / 150 !i;
+            paddingL: ($t$.pages_H + $t$.pages_W) / 50 !i;
+            paddingR: ($t$.pages_H + $t$.pages_W) / 50 !i;
+            max-width: $t$.pages_W / 3.5;
+            fs: ($t$.pages_H + $t$.pages_W) / 50;
+            margin-left: $t$.pages_W / 50 !i;
+            margin-bottom: $t$.pages_W / 50 !i;
+        }">
+            <i class="fa-solid fa-comments"></i>
+            <span>Chat</span>
+        </a>
+
+        </main>
+    </section>
+
+
+
+</section>
+
+
+</section>
+</if-block>
+<if-block device="phone">
+<section class="main-card {
+    height: .page_H / 1.5;
+    width: .page_W / 1.2;
+}">
+<section class="heading {
+    height: $t$.main-card_H;
+    width: $t$.main-card_W;
+}">
+    <h1 class=" {
+        fs: ($t$.heading_H + $t$.heading_W) / 15;
+    }">Oops!</h1>
+    <h2 style="text-align: center;" class=" {
+        fs: ($t$.heading_H + $t$.heading_W) / 39;
+    }">Looks like you are lost in the ocean</h2>
+    <h3 class=" {
+        fs: ($t$.heading_H + $t$.heading_W) / 49;
+    }">You’ve landed on a broken link</h3>
+
+
+    <!-- min-height: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 2; -->
+    <section class="sub-heading {
+        max-height: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 1.1;
+        width: $t$.heading_W;
+        marginT: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 16 !i;
+        fs: ($t$.main-card@.sub-heading_H + $t$.main-card@.sub-heading_W) / 60;
+    }">
+        <h1 class=" {
+            marginT:($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+        }">
+            Looking for one of these instead?
+        </h1>
+        <main class=" pages {
+            max-height: (($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 1.1) - ($t$.sub-heading@h1_H + (($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 15));
+            
+            width: $t$.sub-heading_W / 1.1;
+            marginT: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+            marginB: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+        }" style="justify-content: flex-start;">
+
+            <a href="/Home/Index" class=" home pages-link {
+                height: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+                paddingB: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingT: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingL: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                paddingR: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                max-width: $t$.pages_W / 3.5;
+                margin-right: ($t$.pages_H + $t$.pages_W) / 40 !i;
+                margin-bottom: ($t$.pages_H + $t$.pages_W) / 30 !i;
+                fs: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+            }">
+                <i class="fa-solid fa-home"></i>
+                <span>Home</span>
+            </a>
+       
+            <a href="/Account/SignUp" class=" home pages-link {
+                height: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+                paddingB: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingT: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingL: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                paddingR: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                max-width: $t$.pages_W / 3.5;
+                margin-right: ($t$.pages_H + $t$.pages_W) / 40 !i;
+                margin-bottom: ($t$.pages_H + $t$.pages_W) / 30 !i;
+                fs: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+            }">
+                <i class="fa-solid fa-door-open"></i>
+                <span>Register</span>
+            </a>
+       
+            <a href="/Account/Login" class=" home pages-link {
+                height: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+                paddingB: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingT: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingL: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                paddingR: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                max-width: $t$.pages_W / 3.5;
+                margin-right: ($t$.pages_H + $t$.pages_W) / 40 !i;
+                margin-bottom: ($t$.pages_H + $t$.pages_W) / 30 !i;
+                fs: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+            }">
+                <i class="fa-solid fa-user"></i>
+                <span>Login</span>
+            </a>
+       
+            <a href="/Account/ResetPassword" class=" home pages-link {
+                height: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+                paddingB: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingT: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingL: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                paddingR: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                max-width: $t$.pages_W / 2;
+                margin-right: ($t$.pages_H + $t$.pages_W) / 40 !i;
+                margin-bottom: ($t$.pages_H + $t$.pages_W) / 30 !i;
+                fs: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+            }">
+                <i class="fa-solid fa-key"></i>
+                <span>Reset password</span>
+            </a>
+       
+            <a href="/User/Index" class=" home pages-link {
+                height: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+                paddingB: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingT: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30 !i;
+                paddingL: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                paddingR: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 20 !i;
+                max-width: $t$.pages_W / 3.5;
+                margin-right: ($t$.pages_H + $t$.pages_W) / 40 !i;
+                margin-bottom: ($t$.pages_H + $t$.pages_W) / 30 !i;
+                fs: ($t$.heading_H - ($t$.heading@h1_H + $t$.heading@h2_H + $t$.heading@h3_H)) / 30;
+            }">
+                <i class="fa-solid fa-comments"></i>
+                <span>Chat</span>
+            </a>
+       
+
+
+</section>
+
+
+</section>
+</if-block>
+    <script>
+        function isUserTypingNow() {
+  const el = document.activeElement;
+  return (
+    el &&
+    (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') &&
+    !el.readOnly &&
+    !el.disabled
+  );
+}
+
+
+function getCurrentDeviceType() {
+  const width = window.innerWidth;
+  if (width <= 480) return "phone";
+  if (width <= 768) return "tab";
+  if (width <= 1024) return "lap";
+  if (width <= 1440) return "pc";
+  return "tv";
+}
+
+function bindMirroredInputs() {
+  // const all = [...document.querySelectorAll("input[host], textarea[host], input[connect], textarea[connect]")];
+  // const map = {};
+
+  // all.forEach(el => {
+  //   const key = el.getAttribute("host") || el.getAttribute("connect");
+  //   if (!map[key]) map[key] = [];
+  //   map[key].push(el);
+  // });
+
+  // for (const key in map) {
+  //   const group = map[key];
+  //   group.forEach(el => {
+  //     el.addEventListener("input", () => {
+  //       group.forEach(target => {
+  //         if (target !== el) target.value = el.value;
+  //       });
+  //     });
+  //   });
+  // }
+}
+function hostAndConnect() {
+  let hosts = document.querySelectorAll("input[host]");
+  let connects = document.querySelectorAll("input[connect]");
+  hosts.forEach(h => {
+    connects.forEach(con => {
+      let connectAttribute = con.getAttribute("connect");
+      let hostAttribute = h.getAttribute("host");
+      if (connectAttribute == hostAttribute) {
+        h.addEventListener("input", () => {
+          if (con.value != h.value) {
+
+            con.value = h.value;
+            con.dispatchEvent(new Event("input", { bubbles: true }));
+          }
+        });
+        con.addEventListener("input", () => {
+          if (h.value != con.value) {
+          h.value = con.value;
+          h.dispatchEvent(new Event("input", { bubbles: true }));
+          }
+        });
+      }
+    });
+  });
+}
+hostAndConnect();
+
+
+
+function handleMoveTags() {
+  document.querySelectorAll("move[ele]").forEach(moveTag => {
+    const selector = moveTag.getAttribute("ele");
+    if (!selector) return;
+
+    let original;
+    if (selector.includes("@")) {
+      const parts = selector.split("@");
+      let base = document.querySelector(parts[0]);
+      for (let i = 1; i < parts.length && base; i++) {
+        base = base.querySelector(parts[i]);
+      }
+      original = base;
+    } else {
+      original = document.querySelector(selector);
+    }
+
+    if (!original) return;
+
+    const moveAttributes = [...moveTag.attributes].filter(attr => attr.name !== "ele");
+    let existing = moveTag.querySelector(original.tagName);
+    const isInput = original.tagName === "INPUT" || original.tagName === "TEXTAREA";
+
+    const shouldReplace =
+      !existing ||
+      moveAttributes.some(attr => existing.getAttribute(attr.name) !== attr.value) ||
+      (isInput && existing.value !== original.value);
+
+    if (!shouldReplace) return;
+    if (existing) existing.remove();
+
+    const clone = original.cloneNode(true);
+    moveAttributes.forEach(attr => clone.setAttribute(attr.name, attr.value));
+    if (isInput) clone.value = original.value;
+
+    moveTag.appendChild(clone);
+  });
+}
+
+function moveElementsIntoActiveIf() {
+  const currentDevice = getCurrentDeviceType();
+  const matchingIfBlocks = [...document.querySelectorAll("if-block")].filter(el => {
+    const devices = el.getAttribute("device")?.split("||").map(d => d.trim());
+    return devices?.includes(currentDevice);
+  });
+
+  for (const activeIf of matchingIfBlocks) {
+    const selector = activeIf.getAttribute("move");
+    if (!selector) continue;
+
+    let elementToMove = document.querySelector(selector);
+    if (!elementToMove) {
+      document.querySelectorAll("if-block").forEach(ifEl => {
+        const maybe = ifEl.querySelector(selector);
+        if (maybe) elementToMove = maybe;
+      });
+    }
+
+    if (!elementToMove) continue;
+
+    document.querySelectorAll("if-block").forEach(ifEl => {
+      const existing = ifEl.querySelector(selector);
+      if (existing) existing.remove();
+    });
+
+    if (elementToMove.parentElement) elementToMove.remove();
+    activeIf.appendChild(elementToMove);
+  }
+}
+function updateTargetBlockVisibility(root) {
+  const allTargets = (root || document).querySelectorAll("target-block[element][has]");
+  allTargets.forEach(target => {
+    const sel = target.getAttribute("element");
+    const required = target.getAttribute("has");
+    const scope = root || document;
+    const targetEl = scope.querySelector(sel);
+    const hasClass = targetEl?.classList.contains(required.replace(/^\./, ""));
+
+    if (hasClass) {
+      target.setAttribute("data-active", "true");
+    } else {
+      target.removeAttribute("data-active");
+    }
+  });
+}
+
+function applyDynamicStylesToElement(root) {
+  updateTargetBlockVisibility(root);
+
+  const propertyMap = {
+    marginT: "margin-top", marginR: "margin-right",
+    marginB: "margin-bottom", marginL: "margin-left",
+    paddingT: "padding-top", paddingR: "padding-right",
+    paddingB: "padding-bottom", paddingL: "padding-left",
+    fs: "font-size"
+  };
+
+  const currentDevice = getCurrentDeviceType();
+
+  const all = [...(root || document).querySelectorAll("[class*='{']")].filter(el => {
+    const ifb = el.closest("if-block");
+    if (ifb) {
+      const devs = (ifb.getAttribute("device") || "").split("||").map(d => d.trim());
+      if (!devs.includes(currentDevice)) return false;
+    }
+
+    const target = el.closest("target-block[element][has]");
+    if (target) {
+      const sel = target.getAttribute("element");
+      const required = target.getAttribute("has");
+      const scope = root || document;
+      const targetEl = scope.querySelector(sel);
+      const hasClass = targetEl?.classList.contains(required.replace(/^\./, ""));
+      if (hasClass) {
+        target.setAttribute("data-active", "true");
+      } else {
+        target.removeAttribute("data-active");
+        return false;
+      }
+    }
+
+    return true;
+  });
+
+  all.forEach(el => {
+    const classAttr = el.getAttribute("class");
+    const match = classAttr.match(/\{([^}]+)\}/);
+    if (!match) return;
+
+    const rules = match[1].split(";").map(r => r.trim()).filter(Boolean);
+    rules.forEach(rule => {
+      let [rawProp, expr] = rule.split(":").map(s => s.trim());
+      if (!rawProp || !expr) return;
+
+      const prop = propertyMap[rawProp] || rawProp;
+      let important = false;
+      if (expr.endsWith("!i")) {
+        important = true;
+        expr = expr.slice(0, -3).trim();
+      }
+
+      // $t$.selector1@selector2_(H|W)
+      expr = expr.replace(/\$t\$\.(.+?)_(H|W)/g, (_, chain, dim) => {
+        const parts = chain.split("@");
+        let node = el.closest(parts[0].startsWith(".") ? parts[0] : `.${parts[0]}`);
+        for (let i = 1; i < parts.length && node; i++) {
+          node = node.querySelector(parts[i]);
+        }
+        return node ? (dim === "H" ? node.offsetHeight : node.offsetWidth) : "0";
+      });
+
+      // Global selector (root-based): .selector1@selector2_(H|W)
+      expr = expr.replace(/([.#][\w@-]+)_(H|W)/g, (_, sel, dim) => {
+        const parts = sel.split("@");
+        let base = (root || document).querySelector(parts[0]);
+        for (let i = 1; i < parts.length && base; i++) {
+          base = base.querySelector(parts[i]);
+        }
+        if (!base) return "0";
+
+        const ifb = base.closest("if-block");
+        if (ifb) {
+          const devs = (ifb.getAttribute("device") || "").split("||").map(d => d.trim());
+          if (!devs.includes(currentDevice)) return "0";
+        }
+
+        return dim === "H" ? base.offsetHeight : base.offsetWidth;
+      });
+
+      try {
+        const val = Function(`return ${expr}`)();
+        if (!isNaN(val)) {
+          el.style.setProperty(prop, val + "px", important ? "important" : "");
+        }
+      } catch (err) {
+        console.warn(`Failed to evaluate class-style expression: "${expr}"`, err);
+        console.warn(el);
+      }
+    });
+  });
+}
+
+
+
+function applyDynamicStyles() {
+  applyDynamicStylesToElement(document);
+}
+
+function applyDynamicStylesToClone() {
+  const clone = document.body.cloneNode(true);
+  applyDynamicStylesToElement(clone);
+  return cleanString(clone.innerHTML);
+}
+
+let mutationObserver = null;
+let resizeObserver = null;
+
+function connectLayoutObservers() {
+  if (isUserTypingNow()) return;
+
+  if (!mutationObserver) {
+    mutationObserver = new MutationObserver(() => applyDynamicStyles());
+    mutationObserver.observe(document.body, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["class", "style", "ds", "device", "has", "element"],
+    });
+  }
+
+  if (!resizeObserver) {
+    resizeObserver = new ResizeObserver(() => applyDynamicStyles());
+    resizeObserver.observe(document.body);
+  }
+}
+
+function disconnectLayoutObservers() {
+  if (mutationObserver) {
+    mutationObserver.disconnect();
+    mutationObserver = null;
+  }
+
+  if (resizeObserver) {
+    resizeObserver.disconnect();
+    resizeObserver = null;
+  }
+}
+
+
+
+function normalizeHTML(str) {
+  return str.replace(/\s+/g, ' ')
+    .replace(/style="[^"]*"/g, '')
+    .trim();
+}
+
+function cleanString(str) {
+  return str.replace(/[\n\r\t\f\v]+/g, ' ')
+    .replace(/ {2,}/g, ' ')
+    .trim();
+}
+
+function setBodyHeight() {
+  document.querySelector("body").style.height = window.innerHeight + "px";
+}
+
+function init() {
+ setTimeout(() => {
+   setBodyHeight();
+  moveElementsIntoActiveIf();
+  handleMoveTags();
+  bindMirroredInputs();
+ }, 50);
+}
+
+window.addEventListener("DOMContentLoaded", init);
+window.addEventListener("resize", init);
+
+function  observeLayoutChanges() {
+  connectLayoutObservers();
+}
+
+observeLayoutChanges();
+
+/*
+!) Theme is suported dark and light
+theme="dark" theme="light"
+
+!) $t$TagName is not supported. Experiemtn with it
+
+!) target block element="" does not support %t% and those syntaxes, it just takes
+	 simple class
+*/
+    </script>
+</body>
+</html>
